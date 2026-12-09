@@ -1,0 +1,103 @@
+/* Scoped to the unpublished homepage model. Shared theme and colour tokens remain authoritative. */
+.home-model :is(.model-gold-action,#main a.bg-brandBlue,#contact-form button[type="submit"],#main a[href="catalogue.html"].border-brandBlue),
+.home-model :is(#ai-chat-toggle,#ai-chat-send){
+  background:linear-gradient(160deg,var(--model-gold-highlight) 0%,var(--model-gold) 42%,var(--model-gold-deep) 100%);
+  color:var(--muziris-navy);
+  border:1px solid var(--muziris-navy);
+  box-shadow:inset 0 1px 0 rgb(255 255 255/.8),inset 0 -2px 0 rgb(10 25 47/.15),0 5px 18px rgb(10 25 47/.14);
+  isolation:isolate;
+  overflow:hidden;
+  transition:background-color .18s ease,box-shadow .18s ease,transform .18s ease;
+}
+.home-model :is(.model-gold-action,#main a.bg-brandBlue,#contact-form button[type="submit"],#main a[href="catalogue.html"].border-brandBlue){
+  position:relative;
+  min-height:48px;
+  border-radius:10px;
+  font-family:var(--muziris-font-heading);
+  font-weight:800;
+  text-decoration:none;
+}
+.home-model :is(.model-gold-action,#main a.bg-brandBlue,#contact-form button[type="submit"],#main a[href="catalogue.html"].border-brandBlue):not(:disabled):hover,
+.home-model :is(#ai-chat-toggle,#ai-chat-send):not(:disabled):hover{
+  background:linear-gradient(160deg,var(--model-gold-highlight) 8%,var(--model-gold) 62%,var(--model-gold-deep) 100%);
+  color:var(--muziris-navy);
+  box-shadow:inset 0 1px 0 rgb(255 255 255/.9),inset 0 -2px 0 rgb(10 25 47/.15),0 6px 22px rgb(10 25 47/.22);
+}
+.home-model :is(.model-gold-action,#main a.bg-brandBlue,#contact-form button[type="submit"],#main a[href="catalogue.html"].border-brandBlue,#ai-chat-send)::after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  top:-60%;bottom:-60%;left:-60%;width:45%;
+  background:linear-gradient(100deg,transparent,rgb(255 255 255/.6),transparent);
+  transform:translateX(0) skewX(-22deg);
+  opacity:0;
+  pointer-events:none;
+}
+.home-model :is(.model-gold-action,#main a.bg-brandBlue,#contact-form button[type="submit"],#main a[href="catalogue.html"].border-brandBlue,#ai-chat-send):not(:disabled):is(:hover,:focus-visible)::after{
+  animation:model-control-sheen 1s ease-out;
+}
+.home-model :is(.model-gold-action,#main a.bg-brandBlue,#contact-form button[type="submit"],#main a[href="catalogue.html"].border-brandBlue,#ai-chat-toggle,#ai-chat-send,#ai-chat-close):focus-visible{
+  outline:3px solid var(--muziris-white);
+  outline-offset:2px;
+  box-shadow:0 0 0 7px var(--muziris-navy),inset 0 1px 0 rgb(255 255 255/.8);
+}
+.home-model #ai-chat-toggle{
+  display:grid;place-items:center;
+  width:48px;height:48px;min-width:48px;min-height:48px;max-width:48px;max-height:48px;
+  box-sizing:border-box;padding:0;border-width:1px;border-radius:16px;scale:1;
+  box-shadow:inset 0 1px 0 rgb(255 255 255/.55),0 4px 14px rgb(10 25 47/.2);
+  transform:translateY(0);
+}
+.home-model #ai-chat-toggle:not(:disabled):hover{transform:translateY(-1px);box-shadow:inset 0 1px 0 rgb(255 255 255/.65),0 6px 18px rgb(10 25 47/.24)}
+.home-model #ai-chat-toggle[aria-expanded="true"]{box-shadow:inset 0 1px 0 rgb(255 255 255/.55),0 4px 14px rgb(10 25 47/.2)}
+.home-model #ai-chat-toggle[aria-expanded="true"]:focus-visible{box-shadow:0 0 0 7px var(--muziris-navy),inset 0 1px 0 rgb(255 255 255/.8)}
+.home-model #ai-chat-toggle>svg{position:static;grid-area:1/1;width:24px;height:24px;pointer-events:none;transition:opacity .16s ease,transform .16s ease}
+.home-model #ai-chat-toggle .model-chat-symbol{opacity:1;transform:scale(1)}
+.home-model #ai-chat-toggle .model-chat-dismiss{opacity:0;transform:scale(.8) rotate(-45deg)}
+.home-model #ai-chat-toggle[aria-expanded="true"] .model-chat-symbol{opacity:0;transform:scale(.8)}
+.home-model #ai-chat-toggle[aria-expanded="true"] .model-chat-dismiss{opacity:1;transform:scale(1) rotate(0)}
+.home-model #ai-chat-window{border:1px solid var(--muziris-navy);width:min(384px,calc(100% - 32px));max-height:calc(100dvh - var(--model-header-height) - 116px)}
+.home-model #ai-chat-window>div:first-child,.home-model #ai-chat-window>div:last-child{flex-shrink:0}
+.home-model #ai-chat-messages{min-height:0;flex:1 1 320px}
+@media(min-width:768px){.home-model #ai-chat-window{max-height:calc(100dvh - var(--model-header-height) - 132px)}}
+.home-model #ai-chat-window>div:first-child{
+  background:linear-gradient(160deg,var(--model-gold-highlight),var(--model-gold) 65%,var(--model-gold-deep));
+  color:var(--muziris-navy);
+  border-bottom:2px solid var(--muziris-navy);
+  gap:10px;
+}
+.home-model #ai-chat-window>div:first-child>div{min-width:0}
+.home-model #ai-chat-window>div:first-child .animate-pulse{background:var(--muziris-navy);animation:none}
+.home-model #ai-chat-close{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex:none;
+  width:44px;
+  height:44px;
+  margin:-6px -6px -6px 0;
+  border:1px solid transparent;
+  border-radius:6px;
+  color:var(--muziris-navy);
+  background:transparent;
+}
+.home-model #ai-chat-close:hover{background:var(--muziris-navy);color:var(--muziris-white);border-color:var(--muziris-navy)}
+.home-model #ai-chat-messages{background:var(--muziris-mist);color:var(--muziris-ink)}
+.home-model #ai-chat-messages .bg-brandBlue{background:var(--model-gold);color:var(--muziris-navy);border:1px solid var(--muziris-navy)}
+.home-model #ai-chat-input{min-width:0}
+.home-model #ai-chat-input:focus-visible{outline:2px solid var(--muziris-navy);outline-offset:2px;box-shadow:none}
+.home-model #ai-chat-send{position:relative;flex:none;min-width:48px;min-height:48px;border-radius:6px}
+.home-model :is(#ai-chat-send,#contact-form button[type="submit"]):disabled{
+  opacity:.55;
+  filter:saturate(.55);
+  cursor:not-allowed;
+  box-shadow:none;
+}
+.home-model :is(#ai-chat-send,#contact-form button[type="submit"]):disabled::after{animation:none;opacity:0}
+/* Preserve the existing form's transient success state when sending is enabled later. */
+.home-model #contact-form button[type="submit"].\!bg-green-600{background-image:none;color:var(--muziris-white)}
+@keyframes model-control-sheen{0%{transform:translateX(0) skewX(-22deg);opacity:0}15%,85%{opacity:.6}100%{transform:translateX(420%) skewX(-22deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){
+  .home-model :is(.model-gold-action,#main a.bg-brandBlue,#contact-form button[type="submit"],#main a[href="catalogue.html"].border-brandBlue,#ai-chat-toggle,#ai-chat-send,#ai-chat-close),
+  .home-model :is(.model-gold-action,#main a.bg-brandBlue,#contact-form button[type="submit"],#main a[href="catalogue.html"].border-brandBlue,#ai-chat-toggle,#ai-chat-send)::after{animation:none!important;transition:none!important}
+}
