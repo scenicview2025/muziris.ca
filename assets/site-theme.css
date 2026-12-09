@@ -93,9 +93,9 @@
 @media(max-width:430px){
 .site-model{--model-header-height:80px}
 .site-model .model-header{min-height:80px}
-.site-model .model-brand{padding:10px 12px}
-.site-model .model-brand-reverse{display:none}
-.site-model .model-brand-compact{display:flex;align-items:center;gap:8px}
+.site-model .model-brand{padding:4px 12px}
+.site-model .model-brand-reverse{display:block;width:clamp(208px,56vw,236px);height:auto;max-width:100%}
+.site-model .model-brand-compact{display:none}
 .site-model .model-compact-emblem{display:block;width:40px;height:auto}
 .site-model .model-compact-wordmark{display:block;width:180px;height:auto}
 .site-model .model-mobile-toggle{margin-right:12px;width:44px;height:44px}
