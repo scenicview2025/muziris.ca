@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-04",
-  "scope": "Catalogue product families and styles for sourcing enquiries; not an inventory statement",
+  "updated": "2026-12-08",
+  "scope": "Catalogue product families and styles for sourcing enquiries; specifications, availability and quotations are confirmed with suppliers; not an inventory statement",
   "categories": [
     {
       "id": "paper",
@@ -320,6 +320,49 @@
         "cotton",
         "drawstring",
         "pouch"
+      ]
+    },
+    {
+      "id": "wood-panels",
+      "title": "MDF & Plywood",
+      "eyebrow": "MDF GRADES, DECORATIVE FACINGS & PLYWOOD FORMATS",
+      "description": "MDF and plywood formats for furniture, fit-outs and fabrication, reviewed around your application and specification.",
+      "href": "wood-panels.html",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/dh6lyhlki/image/upload/v1796176128/muziris/products/raw-interior-mdf-panels-representative-20261201-v1.png",
+          "alt": "Raw Interior MDF Panels"
+        },
+        {
+          "url": "https://res.cloudinary.com/dh6lyhlki/image/upload/v1796176394/muziris/products/melamine-faced-mdf-panels-representative-20261201-v1.png",
+          "alt": "Melamine-Faced MDF Panels"
+        },
+        {
+          "url": "https://res.cloudinary.com/dh6lyhlki/image/upload/v1796176635/muziris/products/film-faced-formwork-plywood-representative-20261201-v1.png",
+          "alt": "Film-Faced Formwork Plywood"
+        }
+      ],
+      "subcategories": [
+        {
+          "label": "MDF panels",
+          "href": "wood-panels.html#catalog-category-0"
+        },
+        {
+          "label": "Plywood panels",
+          "href": "wood-panels.html#catalog-category-1"
+        }
+      ],
+      "keywords": [
+        "MDF",
+        "medium density fibreboard",
+        "plywood",
+        "wood panels",
+        "melamine",
+        "veneer",
+        "cabinet",
+        "marine",
+        "formwork",
+        "bending plywood"
       ]
     }
   ],
@@ -837,6 +880,154 @@
         "packing",
         "bags",
         "Jewellery, gifts and small product packaging."
+      ]
+    },
+    {
+      "id": "raw-interior-mdf-panels",
+      "name": "Raw Interior MDF Panels",
+      "categoryId": "wood-panels",
+      "subcategory": "MDF panels",
+      "kind": "Base substrate",
+      "href": "wood-panels.html#product-raw-interior-mdf-panels",
+      "keywords": [
+        "raw",
+        "interior",
+        "mdf",
+        "panels",
+        "Furniture components, painted cabinetry, routed decorative panels and displays."
+      ]
+    },
+    {
+      "id": "moisture-resistant-mdf-panels",
+      "name": "Moisture-Resistant MDF Panels",
+      "categoryId": "wood-panels",
+      "subcategory": "MDF panels",
+      "kind": "Performance grade",
+      "href": "wood-panels.html#product-moisture-resistant-mdf-panels",
+      "keywords": [
+        "moisture",
+        "resistant",
+        "mdf",
+        "panels",
+        "Cabinetry, millwork and interior fit-outs with specified humidity conditions."
+      ]
+    },
+    {
+      "id": "fire-retardant-mdf-panels",
+      "name": "Fire-Retardant Interior MDF Panels",
+      "categoryId": "wood-panels",
+      "subcategory": "MDF panels",
+      "kind": "Performance grade",
+      "href": "wood-panels.html#product-fire-retardant-mdf-panels",
+      "keywords": [
+        "fire",
+        "retardant",
+        "interior",
+        "mdf",
+        "panels",
+        "Interior panels, fit-outs and fabricated components with a documented project fire requirement."
+      ]
+    },
+    {
+      "id": "melamine-faced-mdf-panels",
+      "name": "Melamine-Faced MDF Panels",
+      "categoryId": "wood-panels",
+      "subcategory": "MDF panels",
+      "kind": "Facing format",
+      "href": "wood-panels.html#product-melamine-faced-mdf-panels",
+      "keywords": [
+        "melamine",
+        "faced",
+        "mdf",
+        "panels",
+        "Cabinetry, shelving, wardrobes and commercial furniture."
+      ]
+    },
+    {
+      "id": "wood-veneered-mdf-panels",
+      "name": "Wood-Veneered MDF Panels",
+      "categoryId": "wood-panels",
+      "subcategory": "MDF panels",
+      "kind": "Facing format",
+      "href": "wood-panels.html#product-wood-veneered-mdf-panels",
+      "keywords": [
+        "wood",
+        "veneered",
+        "mdf",
+        "panels",
+        "Furniture faces, decorative millwork and interior wood-faced panels."
+      ]
+    },
+    {
+      "id": "furniture-cabinet-plywood",
+      "name": "Furniture & Cabinet Plywood",
+      "categoryId": "wood-panels",
+      "subcategory": "Plywood panels",
+      "kind": "Construction / use",
+      "href": "wood-panels.html#product-furniture-cabinet-plywood",
+      "keywords": [
+        "furniture",
+        "cabinet",
+        "plywood",
+        "Cabinets, wardrobes, shelving and interior furniture."
+      ]
+    },
+    {
+      "id": "marine-specified-plywood",
+      "name": "Marine-Specified Plywood",
+      "categoryId": "wood-panels",
+      "subcategory": "Plywood panels",
+      "kind": "Performance grade",
+      "href": "wood-panels.html#product-marine-specified-plywood",
+      "keywords": [
+        "marine",
+        "specified",
+        "plywood",
+        "Marine-related fabrication and moisture-exposure projects with a defined panel specification."
+      ]
+    },
+    {
+      "id": "film-faced-formwork-plywood",
+      "name": "Film-Faced Formwork Plywood",
+      "categoryId": "wood-panels",
+      "subcategory": "Plywood panels",
+      "kind": "Facing format",
+      "href": "wood-panels.html#product-film-faced-formwork-plywood",
+      "keywords": [
+        "film",
+        "faced",
+        "formwork",
+        "plywood",
+        "Concrete-form faces for walls, slabs and related fabrication."
+      ]
+    },
+    {
+      "id": "flexible-bending-plywood",
+      "name": "Flexible / Bending Plywood",
+      "categoryId": "wood-panels",
+      "subcategory": "Plywood panels",
+      "kind": "Construction / use",
+      "href": "wood-panels.html#product-flexible-bending-plywood",
+      "keywords": [
+        "flexible",
+        "bending",
+        "plywood",
+        "Curved furniture, counter fronts, column wraps and architectural fabrication."
+      ]
+    },
+    {
+      "id": "fire-retardant-treated-plywood",
+      "name": "Fire-Retardant-Treated Plywood",
+      "categoryId": "wood-panels",
+      "subcategory": "Plywood panels",
+      "kind": "Performance grade",
+      "href": "wood-panels.html#product-fire-retardant-treated-plywood",
+      "keywords": [
+        "fire",
+        "retardant",
+        "treated",
+        "plywood",
+        "Fit-outs and fabricated plywood components with a defined project fire-performance requirement."
       ]
     }
   ]

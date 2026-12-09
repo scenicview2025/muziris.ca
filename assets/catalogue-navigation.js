@@ -9,7 +9,7 @@
    for(const card of document.querySelectorAll('#catalog-renderer article')) {
     const name=card.querySelector('h3')?.textContent.replace(/\s+/g,' ').trim();
     const item=names.get(name);
-    if(item){card.id='product-'+item.id;card.style.scrollMarginTop='96px';}
+    if(item){card.id='product-'+item.id;card.style.scrollMarginTop='calc(var(--model-header-height) + 20px)';}
    }
    let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}
    if(!scrolled&&/^(product-|catalog-category-)/.test(id)) {
