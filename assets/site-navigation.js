@@ -102,3 +102,14 @@
   addEventListener('hashchange',updateActiveNavigation);
   updateActiveNavigation();
 })();
+
+/* Published catalogue categories: sourcing destinations from the shared catalogue data. */
+(()=>{'use strict';
+ const header=document.getElementById('model-header');if(!header)return;
+ const grids=[...header.querySelectorAll('.model-category-grid')];if(!grids.length)return;
+ const routes=new Set(['products.html','paper-packaging.html','wooden-shipping.html','industrial-bags.html','wood-panels.html','textiles.html','industrial-supplies.html']);
+ function destination(value){const url=new URL(value,location.href);const file=url.pathname.split('/').pop();if(url.origin!==location.origin||!routes.has(file)||url.search)throw Error('Invalid product destination');return file+url.hash;}
+ function link(label,href){const a=document.createElement('a');a.textContent=label;a.href=destination(href);return a;}
+ function build(categories){return categories.map(category=>{if(typeof category.title!=='string'||!Array.isArray(category.subcategories))throw Error('Invalid category');const section=document.createElement('section');section.className='model-category';section.append(link(category.title,category.href));const list=document.createElement('ul');for(const subcategory of category.subcategories){const li=document.createElement('li');li.append(link(subcategory.label,subcategory.href));list.append(li);}section.append(list);return section;});}
+ fetch('assets/catalogue-data.json').then(response=>{if(!response.ok)throw Error('Catalogue unavailable');return response.json();}).then(data=>{if(!Array.isArray(data.categories))throw Error('Invalid catalogue');for(const grid of grids){const sections=build(data.categories);grid.replaceChildren(...sections);}header.dataset.catalogueCategoriesReady='true';}).catch(()=>{});
+})();
