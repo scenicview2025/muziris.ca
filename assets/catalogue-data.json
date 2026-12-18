@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-18",
   "scope": "Catalogue product families and styles for sourcing enquiries; specifications, availability and quotations are confirmed with suppliers; not an inventory statement",
   "categories": [
     {
@@ -363,6 +363,108 @@
         "marine",
         "formwork",
         "bending plywood"
+      ]
+    },
+    {
+      "id": "textiles",
+      "title": "Textiles, Fabrics & Apparel",
+      "eyebrow": "YARNS, FABRICS, HOME TEXTILES & APPAREL",
+      "description": "Explore yarns, woven fabrics, bedding, table linen, rugs and apparel. Fibre, construction, dimensions, colours and finishes are reviewed for each sourcing enquiry.",
+      "href": "textiles.html",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/dh6lyhlki/image/upload/v1797293032/muziris/products/cotton-spun-yarns-representative-20261214-v1.png",
+          "alt": "Cotton spun yarns"
+        },
+        {
+          "url": "https://res.cloudinary.com/dh6lyhlki/image/upload/v1797298555/muziris/products/cotton-terry-towels-representative-20261214-v1.png",
+          "alt": "Cotton terry towels"
+        },
+        {
+          "url": "https://res.cloudinary.com/dh6lyhlki/image/upload/v1797293082/muziris/products/cotton-jersey-t-shirts-representative-20261214-v1.png",
+          "alt": "Cotton jersey T-shirts"
+        }
+      ],
+      "subcategories": [
+        {
+          "label": "Yarns & woven fabrics",
+          "href": "textiles.html#catalog-category-0"
+        },
+        {
+          "label": "Bedding & towels",
+          "href": "textiles.html#catalog-category-1"
+        },
+        {
+          "label": "Table & kitchen linen",
+          "href": "textiles.html#catalog-category-2"
+        },
+        {
+          "label": "Rugs & throws",
+          "href": "textiles.html#catalog-category-3"
+        },
+        {
+          "label": "Apparel & uniforms",
+          "href": "textiles.html#catalog-category-5"
+        }
+      ],
+      "keywords": [
+        "textile",
+        "fabric",
+        "yarn",
+        "apparel",
+        "garment",
+        "cotton",
+        "linen",
+        "bedding",
+        "towel",
+        "uniform",
+        "rug"
+      ]
+    },
+    {
+      "id": "industrial-supplies",
+      "title": "Industrial Supplies",
+      "eyebrow": "ROPES, FELT & COATED MATERIALS",
+      "description": "General-purpose rope, industrial felt and coated fabric roll goods, grouped by the requirements buyers use to source them.",
+      "href": "industrial-supplies.html",
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/dh6lyhlki/image/upload/v1797297816/muziris/products/polypropylene-general-purpose-rope-representative-20261214-v1.png",
+          "alt": "Polypropylene general-purpose rope"
+        },
+        {
+          "url": "https://res.cloudinary.com/dh6lyhlki/image/upload/v1797297821/muziris/products/needlepunched-technical-felt-rolls-representative-20261214-v1.png",
+          "alt": "Needlepunched technical felt rolls"
+        },
+        {
+          "url": "https://res.cloudinary.com/dh6lyhlki/image/upload/v1797297852/muziris/products/pvc-coated-woven-polyester-fabric-representative-20261214-v1.png",
+          "alt": "PVC-coated woven polyester fabric"
+        }
+      ],
+      "subcategories": [
+        {
+          "label": "Ropes & Cordage",
+          "href": "industrial-supplies.html#catalog-category-0"
+        },
+        {
+          "label": "Industrial Felt & Nonwovens",
+          "href": "industrial-supplies.html#catalog-category-1"
+        },
+        {
+          "label": "Coated Fabrics & Cover Materials",
+          "href": "industrial-supplies.html#catalog-category-2"
+        }
+      ],
+      "keywords": [
+        "industrial supplies",
+        "rope",
+        "cordage",
+        "polypropylene",
+        "technical felt",
+        "nonwoven",
+        "coated fabric",
+        "cover material",
+        "PVC"
       ]
     }
   ],
@@ -1028,6 +1130,306 @@
         "treated",
         "plywood",
         "Fit-outs and fabricated plywood components with a defined project fire-performance requirement."
+      ]
+    },
+    {
+      "id": "cotton-spun-yarns",
+      "name": "Cotton spun yarns",
+      "categoryId": "textiles",
+      "subcategory": "Yarns & woven fabrics",
+      "kind": "Product type",
+      "href": "textiles.html#product-cotton-spun-yarns",
+      "keywords": [
+        "Spun cotton yarns for weaving, knitting and textile conversion. Specify count, ply, spinning method and package for your production needs.",
+        "Knitting mills, weaving mills and textile converters."
+      ]
+    },
+    {
+      "id": "cotton-poplin-fabrics",
+      "name": "Cotton poplin fabrics",
+      "categoryId": "textiles",
+      "subcategory": "Yarns & woven fabrics",
+      "kind": "Product type",
+      "href": "textiles.html#product-cotton-poplin-fabrics",
+      "keywords": [
+        "Fine plain-weave cotton fabric for shirting, dresses and lightweight garments. Choose the weight, width, colour and finishing requirements.",
+        "Shirting, dresses and lightweight apparel."
+      ]
+    },
+    {
+      "id": "cotton-denim-fabrics",
+      "name": "Cotton denim fabrics",
+      "categoryId": "textiles",
+      "subcategory": "Yarns & woven fabrics",
+      "kind": "Product type",
+      "href": "textiles.html#product-cotton-denim-fabrics",
+      "keywords": [
+        "Denim roll goods for jeanswear, jackets and accessories. Share the required weight, shade, stretch and wash compatibility.",
+        "Jeanswear, jackets and accessories."
+      ]
+    },
+    {
+      "id": "flax-linen-woven-fabrics",
+      "name": "Flax/linen woven fabrics",
+      "categoryId": "textiles",
+      "subcategory": "Yarns & woven fabrics",
+      "kind": "Product type",
+      "href": "textiles.html#product-flax-linen-woven-fabrics",
+      "keywords": [
+        "Flax-based woven cloth for apparel and textile conversion. Specify fibre composition, weight, width and finish to suit your application.",
+        "Apparel and textile conversion."
+      ]
+    },
+    {
+      "id": "polyester-viscose-woven-suiting-fabrics",
+      "name": "Polyester/viscose woven suiting fabrics",
+      "categoryId": "textiles",
+      "subcategory": "Yarns & woven fabrics",
+      "kind": "Product type",
+      "href": "textiles.html#product-polyester-viscose-woven-suiting-fabrics",
+      "keywords": [
+        "Woven polyester-viscose suiting for tailoring, uniforms and garment production. Blend, weave, weight, drape and finish are specified for each enquiry.",
+        "Tailoring, uniform and garment conversion."
+      ]
+    },
+    {
+      "id": "cotton-bed-sheets",
+      "name": "Cotton bed sheets",
+      "categoryId": "textiles",
+      "subcategory": "Bedding & towels",
+      "kind": "Product type",
+      "href": "textiles.html#product-cotton-bed-sheets",
+      "keywords": [
+        "Cotton flat and fitted sheet formats for hospitality and bedding ranges. Share dimensions, weave, mattress depth and laundering needs.",
+        "Hospitality, linen distributors and home-textile wholesale"
+      ]
+    },
+    {
+      "id": "cotton-duvet-covers",
+      "name": "Cotton duvet covers",
+      "categoryId": "textiles",
+      "subcategory": "Bedding & towels",
+      "kind": "Product type",
+      "href": "textiles.html#product-cotton-duvet-covers",
+      "keywords": [
+        "Removable cotton duvet covers for hospitality and bedding ranges. Specify dimensions, closure, ties and whether a cover or set is required.",
+        "Hospitality and bedding wholesale"
+      ]
+    },
+    {
+      "id": "cotton-terry-towels",
+      "name": "Cotton terry towels",
+      "categoryId": "textiles",
+      "subcategory": "Bedding & towels",
+      "kind": "Product type",
+      "href": "textiles.html#product-cotton-terry-towels",
+      "keywords": [
+        "Cotton terry-loop towels for hospitality, spa and linen ranges. Size, weight, borders and packing are selected for your requirements.",
+        "Hospitality, spa and linen wholesale"
+      ]
+    },
+    {
+      "id": "cotton-kitchen-and-tea-towels",
+      "name": "Cotton kitchen and tea towels",
+      "categoryId": "textiles",
+      "subcategory": "Table & kitchen linen",
+      "kind": "Product type",
+      "href": "textiles.html#product-cotton-kitchen-and-tea-towels",
+      "keywords": [
+        "Woven cotton kitchen and tea towels for linen ranges and hospitality. Specify dimensions, weave, hem, hanging loop and print or colour.",
+        "Kitchen-linen wholesale, hospitality and promotional sourcing"
+      ]
+    },
+    {
+      "id": "cotton-tablecloths",
+      "name": "Cotton tablecloths",
+      "categoryId": "textiles",
+      "subcategory": "Table & kitchen linen",
+      "kind": "Product type",
+      "href": "textiles.html#product-cotton-tablecloths",
+      "keywords": [
+        "Cotton table covers for restaurants, events and home-textile ranges. Table size, drop, shape, colour and finish can be specified.",
+        "Restaurants, event linen suppliers and home-textile distributors"
+      ]
+    },
+    {
+      "id": "cotton-table-napkins",
+      "name": "Cotton table napkins",
+      "categoryId": "textiles",
+      "subcategory": "Table & kitchen linen",
+      "kind": "Product type",
+      "href": "textiles.html#product-cotton-table-napkins",
+      "keywords": [
+        "Hemmed cotton napkins for hospitality, events and table-linen ranges. Specify weave, size, edge finish, colour and packing.",
+        "Hospitality, event suppliers and table-linen wholesale"
+      ]
+    },
+    {
+      "id": "cotton-blankets-and-throws",
+      "name": "Cotton blankets and throws",
+      "categoryId": "textiles",
+      "subcategory": "Rugs & throws",
+      "kind": "Product type",
+      "href": "textiles.html#product-cotton-blankets-and-throws",
+      "keywords": [
+        "Unfilled cotton blankets and throws for bedding and home-textile ranges. Choose dimensions, weight, texture and edging for the intended use.",
+        "Bedding, hospitality and home-decor wholesale"
+      ]
+    },
+    {
+      "id": "hand-knotted-wool-rugs",
+      "name": "Hand-knotted wool rugs",
+      "categoryId": "textiles",
+      "subcategory": "Rugs & throws",
+      "kind": "Product type",
+      "href": "textiles.html#product-hand-knotted-wool-rugs",
+      "keywords": [
+        "Wool rugs made with individual knots around a woven foundation. Share design, dimensions, pile, knot construction and finishing requirements.",
+        "Rug distributors, hospitality and interior projects"
+      ]
+    },
+    {
+      "id": "hand-tufted-wool-rugs",
+      "name": "Hand-tufted wool rugs",
+      "categoryId": "textiles",
+      "subcategory": "Rugs & throws",
+      "kind": "Product type",
+      "href": "textiles.html#product-hand-tufted-wool-rugs",
+      "keywords": [
+        "Wool rugs tufted through a backing for interiors and hospitality projects. Specify pile, backing, dimensions, edge finish and design.",
+        "Hospitality, residential projects and rug wholesale"
+      ]
+    },
+    {
+      "id": "cotton-placemats",
+      "name": "Cotton placemats",
+      "categoryId": "textiles",
+      "subcategory": "Table & kitchen linen",
+      "kind": "Product type",
+      "href": "textiles.html#product-cotton-placemats",
+      "keywords": [
+        "Individual cotton placemats for restaurants and table-linen ranges. Choose dimensions, weave, edge finish, colour and packing.",
+        "Table-linen wholesale, restaurants and home-decor distributors"
+      ]
+    },
+    {
+      "id": "cotton-jersey-t-shirts",
+      "name": "Cotton jersey T-shirts",
+      "categoryId": "textiles",
+      "subcategory": "Apparel & uniforms",
+      "kind": "Product type",
+      "href": "textiles.html#product-cotton-jersey-t-shirts",
+      "keywords": [
+        "Cotton jersey crew-neck T-shirts for private-label, promotional and staff clothing. Share fit, weight, size run and branding requirements.",
+        "Promotional distributors, private-label basics and general staff clothing."
+      ]
+    },
+    {
+      "id": "pique-polo-shirts",
+      "name": "Pique polo shirts",
+      "categoryId": "textiles",
+      "subcategory": "Apparel & uniforms",
+      "kind": "Product type",
+      "href": "textiles.html#product-pique-polo-shirts",
+      "keywords": [
+        "Collared pique-knit polos for corporate, hospitality and promotional clothing. Fabric weight, collar, placket, fit and embroidery are specified to order.",
+        "Corporate uniform distributors, hospitality and promotional apparel."
+      ]
+    },
+    {
+      "id": "crewneck-sweatshirts",
+      "name": "Crewneck sweatshirts",
+      "categoryId": "textiles",
+      "subcategory": "Apparel & uniforms",
+      "kind": "Product type",
+      "href": "textiles.html#product-crewneck-sweatshirts",
+      "keywords": [
+        "Unhooded crewneck sweatshirts for casualwear, teamwear and staff layers. Specify fabric, weight, fit, rib trims and branding.",
+        "Private-label casualwear, teamwear and general staff layers."
+      ]
+    },
+    {
+      "id": "pullover-hoodies",
+      "name": "Pullover hoodies",
+      "categoryId": "textiles",
+      "subcategory": "Apparel & uniforms",
+      "kind": "Product type",
+      "href": "textiles.html#product-pullover-hoodies",
+      "keywords": [
+        "Pullover hoodies for adult casualwear, merchandise and uniform ranges. Share fabric, weight, hood, pocket, fit and artwork requirements.",
+        "Branded casualwear, institutional merchandise and uniform distributors."
+      ]
+    },
+    {
+      "id": "woven-button-up-shirts",
+      "name": "Woven button-up shirts",
+      "categoryId": "textiles",
+      "subcategory": "Apparel & uniforms",
+      "kind": "Product type",
+      "href": "textiles.html#product-woven-button-up-shirts",
+      "keywords": [
+        "Woven button-up shirts for corporate, hospitality and private-label ranges. Specify fibre, weave, fit, sleeves, collar, cuffs and branding.",
+        "Corporate uniform distributors, hospitality, wholesale fashion and private labels."
+      ]
+    },
+    {
+      "id": "woven-uniform-trousers",
+      "name": "Woven uniform trousers",
+      "categoryId": "textiles",
+      "subcategory": "Apparel & uniforms",
+      "kind": "Product type",
+      "href": "textiles.html#product-woven-uniform-trousers",
+      "keywords": [
+        "Woven trousers for corporate, hospitality and general staff uniforms. Fabric, fit, pockets, sizing and reinforcement follow your requirements.",
+        "Corporate, hospitality and ordinary industrial staff uniform buyers."
+      ]
+    },
+    {
+      "id": "denim-jeans",
+      "name": "Denim jeans",
+      "categoryId": "textiles",
+      "subcategory": "Apparel & uniforms",
+      "kind": "Product type",
+      "href": "textiles.html#product-denim-jeans",
+      "keywords": [
+        "Denim jeans for private-label and wholesale ranges. Specify denim, fit, rise, wash, seams, trims and size run.",
+        "Fashion wholesalers, private-label denim and retail distributors."
+      ]
+    },
+    {
+      "id": "polypropylene-general-purpose-rope",
+      "name": "Polypropylene general-purpose rope",
+      "categoryId": "industrial-supplies",
+      "subcategory": "Ropes & Cordage",
+      "kind": "Product type",
+      "href": "industrial-supplies.html#product-polypropylene-general-purpose-rope",
+      "keywords": [
+        "Polypropylene rope for tying, packaging and general applications. Specify diameter, twisted or braided construction, length and intended use.",
+        "Packaging, tying, general trade and noncritical industrial uses"
+      ]
+    },
+    {
+      "id": "needlepunched-technical-felt-rolls",
+      "name": "Needlepunched technical felt rolls",
+      "categoryId": "industrial-supplies",
+      "subcategory": "Industrial Felt & Nonwovens",
+      "kind": "Product type",
+      "href": "industrial-supplies.html#product-needlepunched-technical-felt-rolls",
+      "keywords": [
+        "Needlepunched felt roll goods for converting, lining, padding and general industrial components. Fibre, weight, thickness and testing follow the application.",
+        "Converting, padding, lining and general industrial components"
+      ]
+    },
+    {
+      "id": "pvc-coated-woven-polyester-fabric",
+      "name": "PVC-coated woven polyester fabric",
+      "categoryId": "industrial-supplies",
+      "subcategory": "Coated Fabrics & Cover Materials",
+      "kind": "Product type",
+      "href": "industrial-supplies.html#product-pvc-coated-woven-polyester-fabric",
+      "keywords": [
+        "PVC-coated woven polyester roll goods for cover, enclosure and industrial-fabric conversion. Specify coating, weight, width and application requirements.",
+        "Cover, awning, flexible-enclosure and industrial-fabric converting"
       ]
     }
   ]
